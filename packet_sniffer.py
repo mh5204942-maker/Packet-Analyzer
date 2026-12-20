@@ -176,7 +176,7 @@ def scapy_run(args):
 def main():
     p = argparse.ArgumentParser(description="Capture and analyze network packets.",
                                 formatter_class=argparse.RawDescriptionHelpFormatter,
-                                epilog="see the header of this file for examples.... ")
+                                epilog="\n See above for the help............... ")
     p.add_argument("-i", "--interface", help="network interface (default: default system)")
     p.add_argument("-c", "--count", type=int, default=0, help="Stop after N Packets")
     p.add_argument("-t", "--timeout", type=float, default=None, help="stop after N seconds")
@@ -185,14 +185,8 @@ def main():
                    help="show per-layer heder fields and payload hexdump")
     p.add_argument("--payload_bytes", type=int, default=64,
                    help="max payload bytes to hexdump (default 64)")
-    p.add_argument("-w", "--write", metavar="FILE", help="save packet to a .pcap (scapy mode)")
-    p.add_argument("-r", "--read", metavar="FILE", help="analyzer a .pcap insted of sniffing")
-    p.add_argument("--raw", action="store_true",
-                   help="use plane socket + struct insted of scapy")
     args = p.parse_args()
 
-    if args.raw and (args.filter or args.write or args.read):
-        p.error("--filter, --write and --read need the scapy engine (omit --raw)")
 
     scapy_run(args)
 
