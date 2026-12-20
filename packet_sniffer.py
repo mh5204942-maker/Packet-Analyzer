@@ -167,7 +167,7 @@ def scapy_run(args):
         sniff(iface=args.interface, filter=args.filter, prn=analyzer.handle,
               count=args.count, timeout=args.timeout, store=False)
     except PermissionError:
-        sys.exit("Permission denied: Please run this as root (sudo python3  .............).")
+        sys.exit("Permission denied: Please run this as root (sudo python3  ............).")
     except KeyboardInterrupt:
         pass
     except OSError as e:
