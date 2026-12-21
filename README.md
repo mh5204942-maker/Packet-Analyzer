@@ -1,6 +1,6 @@
 # Packet Analyzer.
 
->This script is use to analyze the packets. This can also capture live packets. There are different flags for different purposes such as -v for verbose, -c for limit the numbers, -t for limit the timeout etc. You can also merge flags for better results. There was a filter flag "-f" that you can use for filtering the ports. This program need the root permission and a library scapy installed. Both are very important to use this program. 
+>This script is use to analyze the packets. This can also capture live packets. There are different flags for different purposes such as -v for verbose, -c for limit the numbers, -t for limit the timeout etc. You can also attach flags for better results. There was a filter flag "-f" that you can use for filtering the ports. This program need the root permission and a library scapy installed. Both are very important to use this program. 
 
 ## Ai Usage.
 
