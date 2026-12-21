@@ -12,6 +12,8 @@ git must be install on your system
 ## Demo Vedio.
 ![Demo Video](Demo.mp4)
 
+## Usage Screenshort.
+![Screenshort](Usage.png)
 
 ### clone the repo.
 ```bash
