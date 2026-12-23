@@ -123,7 +123,8 @@ class Analyzer:
                     try:
                         for i in range(d.ancount):
                             rd = d.an[i].rdata
-                            answer.append(rd.decode(error="replace")
+                            answer.append(rd.decode(errors="replace")
+
                                           if isinstance(rd, bytes) else str(rd))
 
                     except Exception:
@@ -153,7 +154,7 @@ class Analyzer:
     def _print_payload(self, payload):
             print(f"        Payload : {len(payload)} bytes")
             if payload.startswith(HTTP_STARTS):
-                first = payload.split(b"\r\n", 1)[0].decode(error="replace")
+                first = payload.split(b"\r\n", 1)[0].decode(errors="replace")
                 print(f"    HTTP    : {first}")
             print(hexdump(payload, max_bytes=self.payload_bytes))
         
